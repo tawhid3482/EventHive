@@ -62,4 +62,12 @@ Event and booking changes that affect seat inventory run in database transaction
 - `database/schema.sql` — database tables, constraints, and indexes
 
 
+## Video Submission
 
+Question 1:JWT Authentication Flow
+
+Video Recording Link: https://drive.google.com/file/d/1cpN-yYGjqyXINFF7JsNtfBtB1xJ1PZw3/view?usp=sharing
+
+Question 2: Role-Based Authorization
+
+Video Recording Link: https://drive.google.com/file/d/1HNKKm_OT2I5lHmOhNKRx-SIes37oYzLg/view?usp=sharing
