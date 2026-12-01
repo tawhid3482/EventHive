@@ -27,7 +27,7 @@ Build and start the compiled server with `npm run build` followed by `npm start`
 DATABASE_URL=db_url
 JWT_SECRET=replace-with-a-long-random-secret
 JWT_EXPIRES_IN=7d
-PORT=3000
+PORT=5000
 ```
 
 `DATABASE_URL` and `JWT_SECRET` are required. `JWT_EXPIRES_IN` defaults to `7d`, and `PORT` defaults to `3000`. The PostgreSQL pool uses TLS for Neon.
