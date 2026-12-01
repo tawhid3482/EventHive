@@ -5,12 +5,21 @@ EventHive is a TypeScript, Express 5 and PostgreSQL API for community event disc
 ## Project links
 
 - **Live deployment:** https://eventhive-backend-ashy.vercel.app/
-- **Interview video:** Add your interview video URL here.
+- **Interview video:**
+
+Question 1:JWT Authentication Flow
+
+Video Recording Link: https://drive.google.com/file/d/1cpN-yYGjqyXINFF7JsNtfBtB1xJ1PZw3/view?usp=sharing
+
+Question 2: Role-Based Authorization
+
+Video Recording Link: https://drive.google.com/file/d/1HNKKm_OT2I5lHmOhNKRx-SIes37oYzLg/view?usp=sharing
+
 
 ## Requirements
 
 - Node.js 22 or newer
-- PostgreSQL
+- PostgreSQL (Neon)
 
 ## Local setup
 
